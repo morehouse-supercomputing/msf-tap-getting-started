@@ -10,13 +10,16 @@ Visit the **[Getting Started Guide](https://whitneynelson.github.io/msf-tap-gett
 - Set up multi-factor authentication with **Okta Verify**
 - Log in to [tap.tacc.utexas.edu](https://tap.tacc.utexas.edu/) for the first time
 - Launch your first Jupyter, RStudio, or remote desktop session
+- Follow the [RStudio on the Supercomputer](https://whitneynelson.github.io/msf-tap-getting-started/rstudio.html) video tutorial
 
 ## Repo Contents
 
 | File | Description |
 |------|-------------|
 | [index.md](index.md) | Getting Started guide (published with GitHub Pages) |
-| [images/](images/) | Screenshots used in the guide |
+| [rstudio.md](rstudio.md) | RStudio on the Supercomputer tutorial (with video) |
+| [videos/](videos/) | Tutorial videos |
+| [images/](images/) | Screenshots used in the guides |
 | [assets/css/style.scss](assets/css/style.scss) | Morehouse maroon theme overrides |
 
 ## Hosted Site

@@ -16,6 +16,8 @@ This guide gets you from a brand-new account to your first session on the **TACC
 4. [Get to know the TAP dashboard](#step-4-get-to-know-the-tap-dashboard)
 5. [Launch your first session](#step-5-launch-your-first-session)
 
+**Tutorials:** [RStudio on the Supercomputer (video)](rstudio.html)
+
 ---
 
 ## Step 1: Create Your TACC Account
@@ -154,6 +156,8 @@ Then:
 > **Save your work.** When a session ends, anything not saved to your files is lost. Save notebooks and scripts in your `$WORK` directory so they're there next time.
 
 When you're done for the day, click **Log Out** in the top-right corner.
+
+> **Next:** Want to use R? Follow the [RStudio on the Supercomputer tutorial](rstudio.html) (includes a 2-minute video).
 
 ---
 

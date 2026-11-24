@@ -1,0 +1,99 @@
+---
+layout: default
+title: RStudio on the Supercomputer
+---
+# RStudio on the Supercomputer
+
+This tutorial shows you how to open **RStudio** on TACC's **Stampede3** supercomputer, right in your web browser, using the TACC Analysis Portal (TAP).
+
+> **New to TAP?** Do the [Getting Started guide](./) first. You need a TACC account, Okta Verify set up for MFA, and at least one successful TAP login.
+
+## Watch the Video
+
+<video controls preload="metadata" poster="images/rstudio-video-poster.jpg" style="width:100%; border:1px solid #ddd; border-radius:6px;">
+  <source src="videos/rstudio-login-tutorial.mp4" type="video/mp4">
+  Your browser can't play this video. <a href="videos/rstudio-login-tutorial.mp4">Download it here</a>.
+</video>
+
+*About 2 minutes. [Download the video](videos/rstudio-login-tutorial.mp4).*
+
+---
+
+## Step-by-Step
+
+### 1. Log in to TAP
+
+Go to **[tap.tacc.utexas.edu](https://tap.tacc.utexas.edu/)** and log in with your TACC username, password, and Okta Verify code. See [Step 3 of the Getting Started guide](./#step-3-log-in-to-tap-for-the-first-time) if you need a refresher.
+
+### 2. Fill out the Submit New Job form
+
+On the left side of the dashboard, fill in these fields in order (each one unlocks the next):
+
+| Field | Choose / enter |
+|---|---|
+| **System** | `Stampede3` |
+| **Application** | `RStudio session` |
+| **Project** | `TRA25001` |
+| **Queue** | `skx-dev` |
+| **Job Name** | `rstudio_example` (or any name, 20 characters max) |
+
+Leave **Nodes** and **Tasks** at `1` and leave the other options blank.
+
+![Submit New Job form filled out for an RStudio session on Stampede3](images/rstudio-video-poster.jpg)
+
+### 3. Click Submit
+
+TAP takes you to the **TAP Job Status** page. At first the status will say **PENDING** while Stampede3 finds a spot for your job. The page refreshes on its own, or you can click **Check Status**.
+
+> This usually takes about a minute. If the status shows **SCRIPT_DELAYED**, that's normal. Keep waiting.
+
+### 4. Copy the session password
+
+When the status changes to **RUNNING**, the message box will show something like:
+
+```
+TAP: Your session is running at http://stampede3.tacc.utexas.edu:60514
+authenticate using username your_tacc_username
+and password AbC123...xyz
+```
+
+**Highlight and copy the long password** after the word "password."
+
+> **This is not your TACC password.** TAP creates a new, one-time password every time you start an RStudio session. Copy it fresh each time.
+
+### 5. Click Connect
+
+Click the green **Connect** button. RStudio opens in a new browser tab.
+
+> Your browser may show **"Not Secure"** in the address bar for this page. That's expected for TAP sessions.
+
+### 6. Sign in to RStudio
+
+On the **Sign in to RStudio** page:
+
+- **Username:** your **TACC username**
+- **Password:** **paste the session password** you copied in step 4
+
+Click **Sign In**. You're now in RStudio running on Stampede3!
+
+---
+
+## When You're Done
+
+1. **Save your work.** Keep scripts and projects in your `$WORK` directory so they're there next time.
+2. Go back to the **TACC Analysis Portal** tab and click the red **End Job** button.
+
+> **Always end your job.** Your session keeps using MSF's allocation hours until you end it or it reaches its time limit (2 hours by default), even if you close the RStudio tab.
+
+---
+
+## Troubleshooting
+
+| Problem | What to try |
+|---|---|
+| RStudio says "Incorrect or invalid username/password" | Make sure you pasted the **session password** from the Job Status page, not your TACC password. Check that no extra spaces were copied. |
+| `TRA25001` isn't in the **Project** menu | You haven't been added to the MSF allocation yet. Contact the allocation manager. |
+| Job stays **PENDING** for a long time | Stampede3 is busy. Check **System Status** on the dashboard and try again later. |
+| You closed the Job Status page | From the TAP dashboard, click your job's name under **Current Jobs** to get back to it. |
+
+[← Back to the Getting Started guide](./)
