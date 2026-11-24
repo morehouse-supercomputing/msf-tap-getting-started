@@ -12,10 +12,30 @@ This tutorial shows you how to open **RStudio** on TACC's **Stampede3** supercom
 
 <video controls preload="metadata" poster="images/rstudio-video-poster.jpg" style="width:100%; border:1px solid #ddd; border-radius:6px;">
   <source src="videos/rstudio-login-tutorial.mp4" type="video/mp4">
+  <track kind="captions" src="videos/rstudio-login-tutorial.en.vtt" srclang="en" label="English" default>
   Your browser can't play this video. <a href="videos/rstudio-login-tutorial.mp4">Download it here</a>.
 </video>
 
-*About 2 minutes. [Download the video](videos/rstudio-login-tutorial.mp4).*
+*About 2 minutes. Captions are on by default; use the **CC** button in the player to turn them off. [Download the video](videos/rstudio-login-tutorial.mp4) · [Download captions (.vtt)](videos/rstudio-login-tutorial.en.vtt)*
+
+<details markdown="1">
+<summary><strong>Read the video transcript</strong></summary>
+
+Okay, so first we're going to click Stampede3, and RStudio for our application. Our project name is TRA25001, our queue is skx-dev, and then job name, you can name this whatever. I'm just naming this "rstudio." And then you can click Submit, and that will submit a job.
+
+So this is sending you onto an actual compute node so that you can run code, run RStudio, whatever else you would like to do.
+
+So in my example, I have a pending status, so that just means that I'm waiting to get on a node. If you don't have a reservation, sometimes it can take a minute. I often just click Check Status, and that will refresh to see if I can actually get on a node. Usually they'll give me something like "Script Delayed," or it will take me directly onto a node.
+
+All right, so as you see, it says "Script Delayed." That's no problem at all. Do the same thing. Click Check Status. Yours might already say Connect. That's okay. You can move forward. But now I see Connect.
+
+All right, in this little message box, it tells me my username and my password. This is going to be the information I use for RStudio. So I hit Connect.
+
+All right, so I type in my username. This is the same username as my TACC username, and then the password that was given to me in that message. So I'm going to just copy that over and paste that into the box. Sign in. And now I am on Stampede3 with RStudio.
+
+All right, so a good practice, of course, is always to log out when it comes to these compute nodes. And then I'm also going to end the job to free up the space on the computer so somebody else can use it.
+
+</details>
 
 ---
 

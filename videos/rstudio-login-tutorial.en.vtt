@@ -1,0 +1,78 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.680
+Okay, so first we're going to click Stampede3,
+and RStudio for our application.
+
+00:00:08.680 --> 00:00:16.840
+Our project name is TRA25001, our queue is skx-dev,
+and then job name, you can name this whatever.
+
+00:00:16.840 --> 00:00:20.600
+I'm just naming this "rstudio."
+
+00:00:20.600 --> 00:00:24.740
+And then you can click Submit,
+and that will submit a job.
+
+00:00:24.740 --> 00:00:35.640
+So this is sending you onto an actual compute node so that
+you can run code, run RStudio, whatever else you would like to do.
+
+00:00:35.640 --> 00:00:43.020
+So in my example, I have a pending status, so that
+just means that I'm waiting to get on a node.
+
+00:00:43.020 --> 00:00:48.000
+If you don't have a reservation,
+sometimes it can take a minute.
+
+00:00:48.000 --> 00:00:57.520
+I often just click Check Status, and that will refresh
+to see if I can actually get on a node.
+
+00:00:57.520 --> 00:01:05.320
+Usually they'll give me something like "Script Delayed,"
+or it will take me directly onto a node.
+
+00:01:05.320 --> 00:01:09.680
+All right, so as you see, it says "Script Delayed."
+That's no problem at all.
+
+00:01:09.680 --> 00:01:13.800
+Do the same thing. Click Check Status.
+Yours might already say Connect.
+
+00:01:13.800 --> 00:01:17.360
+That's okay. You can move forward.
+But now I see Connect.
+
+00:01:17.360 --> 00:01:22.920
+All right, in this little message box,
+it tells me my username and my password.
+
+00:01:22.920 --> 00:01:26.840
+This is going to be the information I use for RStudio.
+So I hit Connect.
+
+00:01:26.840 --> 00:01:31.520
+All right, so I type in my username.
+
+00:01:31.520 --> 00:01:38.600
+This is the same username as my TACC username,
+and then the password that was given to me in that message.
+
+00:01:38.600 --> 00:01:48.560
+So I'm going to just copy that over
+and paste that into the box. Sign in.
+
+00:01:48.560 --> 00:01:53.080
+And now I am on Stampede3 with RStudio.
+
+00:01:53.080 --> 00:01:59.920
+All right, so a good practice, of course, is always
+to log out when it comes to these compute nodes.
+
+00:01:59.920 --> 00:02:07.680
+And then I'm also going to end the job to free up
+the space on the computer so somebody else can use it.
