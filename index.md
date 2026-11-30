@@ -193,3 +193,7 @@ When you're done for the day, click **Log Out** in the top-right corner.
 - [ ] Clicked **End** when finished
 
 Once every box is checked, you're ready to start computing!
+
+---
+
+*Guide created by Whitney Nelson.*

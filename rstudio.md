@@ -117,3 +117,7 @@ Click **Sign In**. You're now in RStudio running on Stampede3!
 | You closed the Job Status page | From the TAP dashboard, click your job's name under **Current Jobs** to get back to it. |
 
 [← Back to the Getting Started guide](./)
+
+---
+
+*Guide created by Whitney Nelson.*
